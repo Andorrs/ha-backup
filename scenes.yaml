@@ -399,4 +399,7 @@
     switch.shellyplug_s_083a8dc0c3e4:
       friendly_name: TV-bänk
       state: 'off'
+    switch.tv_bank_2:
+      friendly_name: TV-bänk 2
+      state: 'off'
   metadata: {}
