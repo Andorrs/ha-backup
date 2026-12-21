@@ -158,6 +158,11 @@
         device_id: decbbc694be3dbaa5dd2bae995fd653b
         entity_id: switch.shellyplug_s_083a8dc0c3e4
         domain: switch
+      - action: switch.toggle
+        metadata: {}
+        target:
+          entity_id: switch.tv_bank_2
+        data: {}
       power_long: []
 - id: '1680595800407'
   alias: Släck ovanvåning vid frånvaro
