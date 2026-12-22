@@ -219,24 +219,21 @@
     light.ikea_tradfri_bulb_sonos_light:
       min_color_temp_kelvin: 2202
       max_color_temp_kelvin: 4000
-      min_mireds: 250
-      max_mireds: 454
       supported_color_modes:
       - color_temp
       color_mode: color_temp
       brightness: 101
       color_temp_kelvin: 2702
-      color_temp: 370
       hs_color:
       - 28.391
       - 65.659
       rgb_color:
       - 255
-      - 166
-      - 87
+      - 167
+      - 88
       xy_color:
-      - 0.526
-      - 0.387
+      - 0.524
+      - 0.388
       off_with_transition: false
       off_brightness:
       friendly_name: IKEA TRADFRI bulb Sonos Light
@@ -245,24 +242,21 @@
     light.ikea_tradfri_bulb_soffhorn_1_light:
       min_color_temp_kelvin: 2202
       max_color_temp_kelvin: 4000
-      min_mireds: 250
-      max_mireds: 454
       supported_color_modes:
       - color_temp
       color_mode: color_temp
       brightness: 153
       color_temp_kelvin: 2702
-      color_temp: 370
       hs_color:
       - 28.391
       - 65.659
       rgb_color:
       - 255
-      - 166
-      - 87
+      - 167
+      - 88
       xy_color:
-      - 0.526
-      - 0.387
+      - 0.524
+      - 0.388
       off_with_transition: false
       off_brightness:
       friendly_name: IKEA TRADFRI bulb Soffhörn 1 Light
@@ -271,24 +265,21 @@
     light.ikea_tradfri_bulb_soffhorn_2_light:
       min_color_temp_kelvin: 2202
       max_color_temp_kelvin: 4000
-      min_mireds: 250
-      max_mireds: 454
       supported_color_modes:
       - color_temp
       color_mode: color_temp
       brightness: 198
       color_temp_kelvin: 2702
-      color_temp: 370
       hs_color:
       - 28.391
       - 65.659
       rgb_color:
       - 255
-      - 166
-      - 87
+      - 167
+      - 88
       xy_color:
-      - 0.526
-      - 0.387
+      - 0.524
+      - 0.388
       off_with_transition: false
       off_brightness:
       friendly_name: IKEA TRADFRI bulb Soffhörn 2 Light
@@ -305,6 +296,9 @@
       state: 'on'
     switch.koksfonster:
       friendly_name: Köksfönster
+      state: 'on'
+    switch.kaffekokare:
+      friendly_name: Kaffekokare
       state: 'on'
   metadata: {}
 - id: '1729950876687'
