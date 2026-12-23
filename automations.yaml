@@ -1374,17 +1374,52 @@
       light:
         area_id: living_room
       button_left_short:
-      - action: switch.turn_off
+      - action: switch.turn_on
         metadata: {}
-        data: {}
         target:
-          area_id: living_room
+          entity_id:
+          - switch.kaffekokare
+          - switch.shellyplug_s_083a8dc276d5
+          - switch.shellyplug_s_083a8dc1890b
+        data: {}
+      - action: light.turn_on
+        metadata: {}
+        target:
+          entity_id:
+          - light.ikea_tradfri_bulb_soffhorn_1_light
+          - light.ikea_tradfri_bulb_soffhorn_2_light
+          - light.ikea_tradfri_bulb_sonos_light
+        data: {}
       button_right_short:
       - action: switch.turn_on
         metadata: {}
-        data: {}
         target:
-          area_id: living_room
+          entity_id: switch.koksfonster
+        data: {}
+      hold_time: 0.5
+      button_left_long:
+      - action: switch.turn_off
+        metadata: {}
+        target:
+          entity_id:
+          - switch.shellyplug_s_083a8dc276d5
+          - switch.shellyplug_s_083a8dc1890b
+          - switch.kaffekokare
+        data: {}
+      - action: light.turn_off
+        metadata: {}
+        target:
+          entity_id:
+          - light.ikea_tradfri_bulb_soffhorn_1_light
+          - light.ikea_tradfri_bulb_soffhorn_2_light
+          - light.ikea_tradfri_bulb_sonos_light
+        data: {}
+      button_right_long:
+      - action: switch.turn_off
+        metadata: {}
+        target:
+          entity_id: switch.koksfonster
+        data: {}
 - id: '1737017949090'
   alias: Trigger calculation max SE3 price next day
   description: ''
