@@ -313,6 +313,9 @@
     switch.isaks_fonster:
       friendly_name: Isaks lampa
       state: 'on'
+    switch.tv_bank_2:
+      friendly_name: TV-bänk 2
+      state: 'on'
   metadata: {}
 - id: '1729981902349'
   name: Lampor nedanvåning släckta
@@ -332,14 +335,11 @@
     light.ikea_tradfri_bulb_soffhorn_1_light:
       min_color_temp_kelvin: 2202
       max_color_temp_kelvin: 4000
-      min_mireds: 250
-      max_mireds: 454
       supported_color_modes:
       - color_temp
       color_mode:
       brightness:
       color_temp_kelvin:
-      color_temp:
       hs_color:
       rgb_color:
       xy_color:
@@ -351,14 +351,11 @@
     light.ikea_tradfri_bulb_soffhorn_2_light:
       min_color_temp_kelvin: 2202
       max_color_temp_kelvin: 4000
-      min_mireds: 250
-      max_mireds: 454
       supported_color_modes:
       - color_temp
       color_mode:
       brightness:
       color_temp_kelvin:
-      color_temp:
       hs_color:
       rgb_color:
       xy_color:
@@ -370,14 +367,11 @@
     light.ikea_tradfri_bulb_sonos_light:
       min_color_temp_kelvin: 2202
       max_color_temp_kelvin: 4000
-      min_mireds: 250
-      max_mireds: 454
       supported_color_modes:
       - color_temp
       color_mode:
       brightness:
       color_temp_kelvin:
-      color_temp:
       hs_color:
       rgb_color:
       xy_color:
@@ -385,6 +379,9 @@
       off_brightness: 101
       friendly_name: IKEA TRADFRI bulb Sonos Light
       supported_features: 40
+      state: 'off'
+    switch.kaffekokare:
+      friendly_name: Paket
       state: 'off'
   metadata: {}
 - id: '1773770908607'
