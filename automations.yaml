@@ -1478,6 +1478,12 @@
         data: {}
         target:
           device_id: 2413ba79f8dec68d81027a6863a84aa8
+      - action: light.turn_on
+        metadata: {}
+        target:
+          entity_id: light.isaks_rum_ikea_tradfri_driver_10w_string
+        data:
+          brightness_pct: 52
     - conditions:
       - condition: trigger
         id:
@@ -1496,6 +1502,11 @@
         data: {}
         target:
           device_id: 2413ba79f8dec68d81027a6863a84aa8
+      - action: light.turn_off
+        metadata: {}
+        target:
+          entity_id: light.isaks_rum_ikea_tradfri_driver_10w_string
+        data: {}
   mode: single
 - id: '1764687178057'
   alias: Trigger Compare Power Peaks
